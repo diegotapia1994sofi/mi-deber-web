@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quejas y Sugerencias – Taller Automotores Continental</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="imagenes/logo_taller.png" alt="Logo Automotores Continental" class="logo" />
+    <h1>Formulario de Quejas y Sugerencias</h1>
+  </header>
+
+  <section class="intro">
+    <p>
+      En Automotores Continental, tu experiencia es nuestra prioridad. Si has tenido algún inconveniente con nuestros servicios de mantenimiento, reparación o atención en el taller, queremos escucharte.
+    </p>
+  </section>
+
+  <form id="feedbackForm">
+    <label for="calificacion">Califique nuestro servicio (0 a 10):</label>
+<input type="range" id="calificacion" name="calificacion" min="0" max="10" step="1" value="5" oninput="actualizarEtiqueta()">
+<div class="calificacion-info">
+  <span id="valorCalificacion">5</span> –
+  <span id="etiquetaCalificacion">Neutro</span>
+  <span id="iconoCalificacion">😐</span>
+</div>
+
+    <label for="nombre">Nombres completos:</label>
+    <input type="text" id="nombre" name="nombre" required />
+
+    <label for="cedula">Número de cédula:</label>
+    <input type="text" id="cedula" name="cedula" required pattern="\d{10}" />
+
+    <label for="correo">Correo electrónico:</label>
+    <input type="email" id="correo" name="correo" required />
+
+    <label for="celular">Número celular:</label>
+    <input type="tel" id="celular" name="celular" required pattern="\d{10}" />
+
+    <label for="placa">Placa del vehículo:</label>
+    <input type="text" id="placa" name="placa" required />
+
+    <label for="detalle">Detalle de lo ocurrido:</label>
+    <textarea id="detalle" name="detalle" rows="5" required></textarea>
+
+    <button type="submit">Enviar comentario</button>
+    <p id="mensajeConfirmacion" class="hidden">✅ ¡Gracias por tu comentario! Nos comunicaremos contigo con una solución.</p>
+  </form>
+    <!-- Botón sin acción por ahora -->
+    <button type="button" class="volver-btn">Volver al menú principal</button>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
